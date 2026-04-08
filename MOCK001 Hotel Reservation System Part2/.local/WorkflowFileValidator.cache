@@ -1,0 +1,14 @@
+Framework/InitAllApplications.xaml|639095517169345532
+Framework/CloseAllApplications.xaml|638996668260000000
+Framework/KillAllProcesses.xaml|639094344182567602
+Framework/RetryCurrentTransaction.xaml|639095978131495967
+Framework/TakeScreenshot.xaml|639086750330866595
+Framework/SetTransactionStatus.xaml|639096008005029082
+Framework/InitAllSettings.xaml|639099455555471278
+Framework/GetTransactionData.xaml|639098533941871391
+Play Area.xaml|639094699740853860
+Play Area 2.xaml|639100111918936374
+Framework/Process.xaml|639098378011761360
+20. RoomAllocationAndValidation/20.a Flowchart of process.xaml|639099489708841014
+20. RoomAllocationAndValidation/20.b FlowchartOfCheckRoomAvailable.xaml|639100115792617859
+Main.xaml|639112208842177494

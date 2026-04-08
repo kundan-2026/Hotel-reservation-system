@@ -1,0 +1,70 @@
+{
+  "name": "MOCK001 Hotel Reservation System Part1",
+  "projectId": "e0b5de9a-ccda-4b14-b1eb-4919758fc491",
+  "description": "There can be 4 sources of booking, and we call them Providers. They are MakeMyTrip, Agoda, Booking.com, IXIGO. We have different format of invoices attached by these 4 providers. MakeMyTrip invoices will have only one booking per Guest but can be for multiple nights. Rest all providers contains multiple bookings for multiple nights.\r\nProcess emails with the subject containing:\r\nBooking Confirmed → Booking Type: Confirmation\r\nBooking Cancelled → Booking Type: Cancellation",
+  "main": "Main.xaml",
+  "dependencies": {
+    "UiPath.Excel.Activities": "[3.2.1]",
+    "UiPath.FlowchartBuilder.Activities": "[1.1.2]",
+    "UiPath.Mail.Activities": "[2.7.10]",
+    "UiPath.PDF.Activities": "[3.25.2]",
+    "UiPath.System.Activities": "[25.12.2]",
+    "UiPath.Testing.Activities": "[25.10.1]",
+    "UiPath.UIAutomation.Activities": "[25.10.28]"
+  },
+  "webServices": [],
+  "entitiesStores": [],
+  "schemaVersion": "4.0",
+  "studioVersion": "26.0.187.0",
+  "projectVersion": "22.3.2026",
+  "runtimeOptions": {
+    "autoDispose": false,
+    "netFrameworkLazyLoading": false,
+    "isPausable": true,
+    "isAttended": false,
+    "requiresUserInteraction": true,
+    "supportsPersistence": false,
+    "workflowSerialization": "NewtonsoftJson",
+    "excludedLoggedData": [
+      "Private:*",
+      "*password*"
+    ],
+    "executionType": "Workflow",
+    "readyForPiP": false,
+    "startsInPiP": false,
+    "mustRestoreAllDependencies": true,
+    "pipType": "ChildSession"
+  },
+  "designOptions": {
+    "projectProfile": "Developement",
+    "outputType": "Process",
+    "libraryOptions": {
+      "privateWorkflows": []
+    },
+    "processOptions": {
+      "ignoredFiles": []
+    },
+    "fileInfoCollection": [
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "bedc2723-0358-4da4-87a7-29d1e0a33603",
+        "testCaseType": "TestCase",
+        "fileName": "Play Area 2.xaml"
+      }
+    ],
+    "saveToCloud": false
+  },
+  "expressionLanguage": "VisualBasic",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "9439f785-d1db-4f8a-9954-4f1280956b5a",
+      "input": [],
+      "output": []
+    }
+  ],
+  "isTemplate": false,
+  "templateProjectData": {},
+  "publishData": {},
+  "targetFramework": "Windows"
+}

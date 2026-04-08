@@ -1,0 +1,6 @@
+{
+  "Name": "MOCK002 Hotel Reservation System Day 2",
+  "ProjectType": "Process",
+  "Description": "Extract the data from the queue and Validate this like if any data is missing and the arival date is in past, then move mail in the failed folder otherwise validate the date and according to provider name fill the data in the particular file in the particular sheet.",
+  "MainFile": "Main.xaml"
+}

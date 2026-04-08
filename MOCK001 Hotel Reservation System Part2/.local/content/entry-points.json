@@ -1,0 +1,22 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "313b065f-0616-4a06-a46e-8acd0f32304e",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "istrOrchestratorQueueName": {
+            "type": "string"
+          },
+          "istrOrchestratorQueueFolder": {
+            "type": "string"
+          }
+        },
+        "required": []
+      }
+    }
+  ]
+}

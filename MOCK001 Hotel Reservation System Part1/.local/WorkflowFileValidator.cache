@@ -1,0 +1,13 @@
+Framework/SendFinalSummaryMail.xaml|639089449655488917
+Framework/KillAllProcesses.xaml|639083041910171833
+Framework/SetTransactionStatus.xaml|639099423800094507
+Framework/InvokeCodeCall.xaml|639099425541507589
+Framework/RetryCurrentTransaction.xaml|639096002549095649
+Framework/InitAllSettings.xaml|639112196236344816
+Framework/CloseAllApplications.xaml|638996668260000000
+Framework/InitAllApplications.xaml|639096647333832925
+Framework/GetTransactionItem.xaml|639094274557518650
+Framework/TakeScreenshot.xaml|639099424735805540
+Play Area 2.xaml|639093929461543578
+Framework/Process.xaml|639099428882367040
+Main.xaml|639099379816557263

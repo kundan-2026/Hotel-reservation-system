@@ -1,0 +1,42 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "Get Asset from orchestrator",
+      "activityId": "GetRobotAsset_6",
+      "resource": "asset",
+      "id": "assetMOCK001 Hotel Reservation SystemFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "MOCK001 Hotel Reservation System",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    },
+    {
+      "activityDisplayName": "Add all items in queue",
+      "activityId": "AddQueueItem_1",
+      "resource": "queue",
+      "key": "MOCK001 Hotel Reservation System.MOCK001 GuestDetails",
+      "id": "queueMOCK001 Hotel Reservation System.MOCK001 GuestDetailsMOCK001 Hotel Reservation SystemFalseMOCK001 GuestDetailsFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "MOCK001 Hotel Reservation System",
+          "isExpression": false,
+          "displayName": "Folder Path"
+        },
+        "name": {
+          "defaultValue": "MOCK001 GuestDetails",
+          "isExpression": false,
+          "displayName": "Queue name"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    }
+  ]
+}

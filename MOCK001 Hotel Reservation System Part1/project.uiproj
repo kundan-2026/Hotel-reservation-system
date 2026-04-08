@@ -1,0 +1,6 @@
+{
+  "Name": "MOCK001 Hotel Reservation System Part1",
+  "ProjectType": "Process",
+  "Description": "There can be 4 sources of booking, and we call them Providers. They are MakeMyTrip, Agoda, Booking.com, IXIGO. We have different format of invoices attached by these 4 providers. MakeMyTrip invoices will have only one booking per Guest but can be for multiple nights. Rest all providers contains multiple bookings for multiple nights.\r\nProcess emails with the subject containing:\r\nBooking Confirmed → Booking Type: Confirmation\r\nBooking Cancelled → Booking Type: Cancellation",
+  "MainFile": "Main.xaml"
+}
